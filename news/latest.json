@@ -1,582 +1,576 @@
 {
- "generated_at_utc": "2026-12-07T01:57:19.544552+00:00",
+ "generated_at_utc": "2026-12-08T06:48:29.522927+00:00",
  "themes": {
   "ai": [
    {
-    "title": "生成AIが粉塵を判定し、散水を自動制御。東洋建設、「粉塵判定・抑制システム」を開発 - デジコン",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PLVJxZHVSWHhaUUZrMjlYV3RGNHZrR0thb3pzUjJZckxLaE1YZG9ieWEtajVCaVV5M1JIUjd1WEU5U2t1UTl3LWs3MXJsaE5NQ1hB?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:03:23 GMT",
-    "source": "デジコン"
+    "title": "第9回人工知能戦略専門調査会 - 内閣府ホームページ",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTnpTZ1h0R09nQldOQ0VjLTBwc1p3ZFRsa0hCekJsZlA1SkczcmVSX3pEQ2dCRmVYSTFVTV9nelVaRTl6dGFtc3I4WmhzRnVUSDFYU2p5Zm1VdmUyWnI5RDgwdFRsTkZXOHVkR2NfY29tMVVF?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:08:13 GMT",
+    "source": "内閣府ホームページ"
    },
    {
-    "title": "新ITパスポート×生成AI講座｜全社員のAI活用の土台を作る 株式会社Gakken LEAP - HRプロ",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhRGNscE5BLVI5c256NXFtZlFOQXkyN2FOMFpXeG96My1hR0cwRXR4bmxvRGgtSnQ1LVhka0trNXNvcF9YTXNVMVZzXzdiSFFNb0tGSEE5dzBSTVNxOHB3RHZkR1ZOZUg3Tl9EZzB3?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:40:46 GMT",
-    "source": "HRプロ"
+    "title": "グローバルAI規制の動向――AI規制は「制定」から「執行」の時代へ - PwC",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMVN6RTRLbmthQlJXRGJYRnlpUmluNlhlWG9odEtKTGVKTUN5NVFxRHR1ZEttWFUwbVVFTktFTk1DN2dsN2NyRlZfTE5yWTl4NzZaT01LekNHSENmM2xmOEpkYktmNmhhZTBudms2RlpqZnhuYVh1R1Y3Y01fZ0lPSEJSc1U3VTVmbTBBRXJPdEdlcDhfSWpCWA?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:16:48 GMT",
+    "source": "PwC"
    },
    {
-    "title": "高校生が社会課題に挑む 生成AIと「壁打ち」する2カ月間 ／東京成徳大学高等学校 - ICT教育ニュース",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwQ1k2RmJOTWZVZkxFRWF1aDZkaUlzaXR3QmhlcDE0SE9vVzlSU3E0TDNpUHZOUGNXWi1adlZrYjBuVF9NdldvZnJjejF6UXJ1?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:17:32 GMT",
-    "source": "ICT教育ニュース"
+    "title": "金沢大学職員を講師に迎え、生成AIの業務活用に関する講演会・研修を開催しました - 国立大学法人名古屋工業大学",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBabEkyS05XaXlJVGZ6UHV1eXJ3dWt0UWZMdjBBWlN0TEZOTlhEbjBOcEdrUUF4dTR5Zm1Rc2NXM2xmaF9YbWZSenA3NHFVXzFUbjhZNHpoWl8ta3dpOGc1Qg?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:01:49 GMT",
+    "source": "国立大学法人名古屋工業大学"
    },
    {
-    "title": "生成AIはRFP作成に有用だが丸投げ厳禁、システム構築の目的は自ら定義を - 日経クロステック Active",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xVFdaa1lZVVFHaXpKM3lXNnlVdWl2bWxzd3JrNnNlT0dZazFld0ppeXc4LXJDRjctZjdHSlBic3R2NHpqSzVudUM2b0RyeGdkOWgyY0R1aExnZFlSLXZPYXNURUF0amt5a3c?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:01:00 GMT",
-    "source": "日経クロステック Active"
+    "title": "妙高市の小中学校で生成AIの学習会 Myファミリールールの振り返りも - 上越妙高タウン情報",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CRGF0SDlJSjFZdXl6UjNCYnBkckl1SFJFbnltVG5pczJ5NC1aa1JISnUtQjRkUUowVk8yaHBiU2wwemU0MUpTNVdtSGgydFVSTmpESU5B?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:10:00 GMT",
+    "source": "上越妙高タウン情報"
    },
    {
-    "title": "生成AIグラビアをグラビアカメラマンが作るとどうなる？第80回：Ming-Image 0.2 Design登場。その実力は？（西川和久） - テクノエッジ TechnoEdge",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kVVgza2FQV09DVVZNZXVOaTVFckdZbkdkaU1WQ2ZnR3haZC1ZTGdDWVFiakE0WTh4aWtFUmhCQTQ1RDI5aFRUUC04ZndacEg3eU9pLVlWN1p3WVVxVThGQ0FTTklRNkU?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:20:40 GMT",
-    "source": "テクノエッジ TechnoEdge"
-   },
-   {
-    "title": "生成AIは儲かるのか？性能が上がっても「月20ドル」のまま…Netflixより高い解約率と企業より利用者が得をする構図 - JBpress",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FZkhQVVVaOFIyWVFhVk80eFpNOWRzdkdERXJQVHRBSU9hWUVTRF9IaW5MY2JTbkZyblNZdzRteURsRVNTUWJVclpPRlRkbU4yN1NRQmx3?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:00:00 GMT",
-    "source": "JBpress"
-   },
-   {
-    "title": "BtoBの情報収集、生成AIが検索広告を上回る！ マーケターの8割超が業務で利用【メディックス調べ】 (Web担当者Forum) - Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0VKLXYwYmI4Mi11VXlaLTVrUUtaWDNsVWlrdm54QTR3U1pvRmhrSVMzblZPSUU4Y3diX0ZtYmliVFVPcmlvTk5fWXdZZUo4QWxtZW5ocHFIUkNTT3hVMUZSY1ZDdDlJQkNlaXFtWFE4cEM5ZWNRWEpaTVd3LUtRQVVWRW9IRUVJMGYyaGRR?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:31:11 GMT",
+    "title": "【関大中等部】生成AIを活用した「絵本プロジェクト」で創造性、英語学習の主体性、ICTリテラシーを育成＝中学受験特集 - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsYngzWmhaZGY1aWQ2THg0b3E4dXJBT2g2eWQzZXM2QVdybDVrTnJBYlpFS0hNR3M3ZFdqLVNCb0wwLWd4Q1BPSDRyYWRZMmthd2JfY1VqdEp2TjJ6UDRtbDRWSnc1TkUzaG1JODF0a09zTUNYbUc2XzZTZmg4WU0?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:12:55 GMT",
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "【特許】Google、生成AIで質問を分割 無駄な検索省略 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlNaG12MjJ0cEs2OHpvZ0gxdWRicUdEUDg1RlVyNnRuTm1OMTMxTnRBVjZkWHo1TUExbmY1YWtnaUt4a3JuYURIeExBX3drc0o3Tm9ucXYxLUxia0h6RzR6dU5xcFhwNEU5akVLaWlIYnFwUm5PaVhJRlhYTkRSc2lRVXRTV1U?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
-    "source": "日本経済新聞"
+    "title": "業務に生成ＡＩを／「若梅会」が勉強会／みなべ - AGARA 紀伊民報",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIQ2h5bTNvb3lxN3UwczQ5SzZ3cVRFOGh5RjRybUh2UndhbHl4NE9Ndk1qR05kWVo2b1A3aEJxTlhINi03VmdjR3FSV0FETldNQ0hCbE04YnZlcGhrNnNF?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:30:00 GMT",
+    "source": "AGARA 紀伊民報"
    },
    {
-    "title": "生成AIグラビアをグラビアカメラマンが作るとどうなる？第80回：Ming-Image 0.2 Design登場。その実力は？（西川和久） - au Webポータル",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wUEM2aVI3cEJLd0NoVVhRbkRsdy1kUm5SOHNBR2o3UGFnbjZIZElfMU5ZWkdoNVJ1LXpFWW9zejQ5b3NkenZmT25iYlE3WnVic1FpWUhVTFdYU0dmekItd1FDem5QN3lESmZWX093?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:41:18 GMT",
-    "source": "au Webポータル"
+    "title": "【公開調査4件を業種別に統合分析】生成AIの活用推進は情報通信64.4%、建設25.7%。金融は4調査とも2位以内｜ネクストスケール調べ - 山陽新聞",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mbHhhSmdadkx0OU1vXzNVU1NpU241Um90M2xobnU5U29RNTNrc0FKUk42eFRnQ2VIZjdOaDVtQXp1TWxaLWtMVk5rRXZXQk4tNlE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:11:00 GMT",
+    "source": "山陽新聞"
    },
    {
-    "title": "米国と中国は人工知能（AI）開発競争を繰り広げているが、世界はどのように対応するのだろうか？ - Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tcDBud2ZpRjZ0c183bmJsRUw3Si1FUnBrb3RudGNQZmxTSEQyOE1HSjA0dWF3LWpndHhaQXVxZDJtY0NSeVFmc3RiblZIR1RmLWVTdGpnQkpkTHZUaG9UQzhpTTdyd0g2bFFPbS1VOGJfVUdfSHdrT1J0U21fRzA?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:02:45 GMT",
-    "source": "Vietnam.vn"
+    "title": "AIで作られた「声」や「顔」は止められる？生成AIとパブリシティ権を弁護士が解説 ～法務省の新指針のポイント - 弁護士法人橋下綜合法律事務所",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBybkZhVVNLTzhXdmx3X1RoWWkzeXVYS1RfS3hnTEs4cmdpdlQyMHNMMDYzNlJtQW9WRUo5NXNVSUpjdzRacEM3bDVlVU8yMUxjU0xyUnM0VlhEMFo1LXllNQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:22:28 GMT",
+    "source": "弁護士法人橋下綜合法律事務所"
    },
    {
-    "title": "Polimill、自治体向け生成AI「QommonsAI」の活用研修を神奈川県海老名市で実施 - ICT教育ニュース",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OQ051WVZLTEs4SVF0LXBLcml4cFhMMUd3X1E0Z2lNSW1xTU9oek80S0RzQlo2UmF4YjdiN2tyXy02UmhyRVNfVHNBWjEyOXRGWWJ0Y2VR?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:17:32 GMT",
-    "source": "ICT教育ニュース"
+    "title": "生成AIは「導入した」だけでは評価できない。生成AI大賞2026、最終審査で問われる5つの基準 - DXマガジン",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FZF9kS3dqc2ItRUZHdjhRb29yT1dMb2VRQ2Rrd3hQUHdGeVdueTRoVThwdEZzTEtFT0hrdDBDOE94OWwtR1AyY0NxYjk3WnFUQm1CUQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:02:27 GMT",
+    "source": "DXマガジン"
    },
    {
-    "title": "新基準に基づく教員研修：実践研修の強化、人工知能の導入。 - Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUxlamhib1d2SEhmUi1yNjVzZkRuTk43ZlhzZnQ3XzFJa1NXYmRPVHpzdG01ZVJBc2tQNTNrYzFpSE5UeTRfTG5PVERyN0xkOTJvR3VLZGh5YnhZQi15eTNKYlFJNEw2a3Y3c1A3bWVCTEpyV3c4VHpiMkl0S245SGo5X3ROUE9EaGllSVJyZ3hla2VpaEVza05SWmJmVi1t?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:24:48 GMT",
-    "source": "Vietnam.vn"
+    "title": "生成AI利用者の59.2%が個人・無料ツールで機密情報を扱う業務を経験、調査で判明 - マイナビニュース",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FNG1qaENTTC1kS242alhzMzFGN1kwMC1zN0ZrdG1NRGJ6YVl6QXNTaWl2c0treEhjMUpBYWZVdlg3MEh2MHRDdWxfYWtmRDAweVkyTllya2JfOXZNaUlsX0VvaEdacnFE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:00:00 GMT",
+    "source": "マイナビニュース"
    },
    {
-    "title": "AIが暗号技術の弱点を発見 OpenAIとAnthropicが共同声明（アスキー） - Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PS2pnVGtDdUtVWlR1NUpnVVZHLUc1dEZOYlVtclZoeFBGODJOQlZEY3M0aS1zT211Wm1KdWxER2wzcU1yTERkc2FmQjNIbzBrR1o0bnFYRXJBNlNPQTdYYUZFWVZuZ1ZlVnd1LS1jajFQQW9qTVYzYXRxNi1KelE?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:50:00 GMT",
-    "source": "Yahoo!ニュース"
+    "title": "Steam新作5,551本の半数超が“生成AI使用”を開示 その申告は何を示しているのか | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01dldEcmxUVlJBNzBSVS1leVdBV3hhYXQzNFhiZ01SdjBiYmJ2ZGpaanRvVE5uRk9qR1hCbkE4a0dWUmNBQldn?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:44:29 GMT",
+    "source": "MEDIAMIXI"
    },
    {
-    "title": "最新AIモデルでも「書くのが最も難しい」言語は？ OpenAIが明かす“学習リソースが少ない言語”の評価結果 - ITmedia",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OdTMzMjdkYllxYVB0RlBoNWRIa2ctRmwxZW9WTWJHWHZGdzB4UVdVSW1FaTd1VDVNVk1fM0pvbVVwdjBhMEQ1a2kwUUI0VXZFdEZRbEdPODM1VVRnN0VKZUJHMm1nUWFWcnJuNXdPVFZvUQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:15:00 GMT",
-    "source": "ITmedia"
-   },
-   {
-    "title": "OpenAIとアンソロピック、AIによる暗号の弱点発見で共同声明 対策を前倒し - Impress Watch",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RNEU3OExTX0pBbXREa2x3NHZFYmg5X0dmT3BRWEVCTUZmVE5sNVJyZGItNWR6LUdpcHRQYndtQ0NvdTJXWTNoa2JNSFZYbXp3TDJUbkJVaUVvR3J5ZDZOdTI0cVI?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:00:00 GMT",
-    "source": "Impress Watch"
-   },
-   {
-    "title": "「Googleドライブ」のファイル整理機能、14年分のデータで試した結果 - ZDNET Japan",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pUC1yM0hUX01uOFBiRzFfbmNieEpDUlZpWHFKRTE3YV9NUnpid21Md1RkUGdsdzJ3M0ZwelZxSFo4bUFTd3JmenVnTUw2TFJPUkE?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:58:00 GMT",
-    "source": "ZDNET Japan"
-   },
-   {
-    "title": "Google、外部AIエージェントにGmailアクセス料を課金へ…来年4月から従量制 - BigGo ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tVzZSRUJZLVdEb3h5XzN2YWlhT2VTVFBhbmZhS29MbVUxUXVHMEhZM0VDTGNPMnF6Y2JSbkZFcnduYjB4ZnZEbEF4UWMzWk95RTdnSlI2R0FoN1doNTNFYkd1UVBnamJfQVhhVy1Rd1phckh2?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 18:25:00 GMT",
+    "title": "アリババ、動画生成AI「HappyWan」発表 1本で45秒を直接生成、70組の全モダリティ参照に対応 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55RGtkMlhDNDM0THNGRFE0bzBRcXJTMnN5azkySXZwYmJySTUzb0U5Vk11Z002VUx1Y2NpVEVTaGQ0bGhCQk9oUmxsV1hqeWNhaEpuRGJ6bF90NTdhOXp6MTBDTzEwei1wclFHOWdnV210WFJ4?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:06:00 GMT",
     "source": "BigGo ファイナンス"
    },
    {
-    "title": "GoogleのAIコーディングツール「Antigravity」がユーザー500万人突破 — クラウド上のエージェントがローカル並みの機能を獲得し、並列処理や自動スケジュール実行も可能に - フリーランスジョブ",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtWDIyRmViTWtuYnBRQ2hvM3FNVWQ0SUJWSVoxWU56a1pUeXJadEYwb3l0MGRscWhETFc3NzIzcEY4SHRZbERDaTRZWk9NbUI2alFhWWVGaXBKVTlGNi13NW9NZmN5MWRoVEVJeVF3?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:36:43 GMT",
-    "source": "フリーランスジョブ"
+    "title": "メタのAIエージェントMuse､欧州でも展開－OpenAI･グーグルと競争激化 - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PMy1vbHdfbzRBdUpGWWs3MElnLWZiWm9zaUFYZWNMNkQ1ZEhHZnJ1Qk8ySzBJX2dBaHRBOF9Cd1FUbDZjSnhVUUdNMDBTblMzQkcwRU9WbHJUdzFBUnlJQ09TendRd2FBMlZ5T1IyLWtXTGowN2FB?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:31:00 GMT",
+    "source": "Bloomberg.com"
    },
    {
-    "title": "Google Meet、会議の内容を「数分の動画」に自動要約する新機能 - CNET Japan",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91cnR6MmQyakJRS1AyOGQ1T1o3UXd3djR6V1ZvaEhIZ2dkOElQWXpUU3ZtYUltZDNFUU1ieFh3ZVpfTmxmTUdMZEk3MERyU0ltT3c?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:17:00 GMT",
-    "source": "CNET Japan"
+    "title": "マイクロソフトAI責任者、OpenAIとAnthropicへの2〜3カ月の遅れは「意図的」と発言 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwRFJyNjliVWMtTm0yRWFWQnB1a05XUDY3dkx3NWxldkg0blNZa2Q0Q3NZeDZEeEQ2V0I1R2ZtWVk0RUhCYjZJR1hEMjBTQ0p4d3BnU3I1YmNDSzR3Rlcxdm5MYkFDSFZRM29CZm1GOG4wMjQ2?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:55:00 GMT",
+    "source": "BigGo ファイナンス"
    },
    {
-    "title": "OpenAIのAIエージェント「dots」でビニールハウスを管理、ABCが実証実験に成功 - 農業とITの未来メディア",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wQV94NXVWbTRPZ2ZfOEtQNEdFc1N0RXlvUF95UEplcWQyUTFrdEtWY2pfOTlCN2VSRXI0VWoxVmZyNlZKdXhmVllzUQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:01:38 GMT",
-    "source": "農業とITの未来メディア"
+    "title": "OpenAIら4社、異なるAIエージェントで相互運用可能なコンテキストを提唱 - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pbFlKbnE2OU9ZeTdPRW5vQk9oZ1hlU29GOUlrZU4yTDlxMUpQQnRKX0JXQmt5RG9qYkhXV3I4X2ExMGZiNjRYRjlPQ0tmR1J2X0FKWmk3eHRqQzAwemRYLW5GQ1JNS00xcENjU180UUUtWFVEYzRiTW9sYi03bDg?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:11:00 GMT",
+    "source": "Yahoo!ニュース"
    },
    {
-    "title": "Anthropic、AIコーディング拡大でGit運用刷新 自社製「Scion」に移行 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUk0NnJERUZVU3ltYXhwWDlySF8tUU9wazVYRndGNDdSOTRKVW42SlVlcG9WeThrNC1oenNNaTZYdjB4R0VBNTRIVm1BMFEwTHlZeXBUUTlEZVRUbklyaDBDdGZreHFuRnZDRy1sMEtNTEFmMmhJYXFhV1JtVDZocWJZUloxbnVRX3lpYXBXdy1JVEdGQW51U3pzcXBObHZOOUMwemxmSVdfakZETjh0MUp5U1RFWmRfZ2RBdk84TQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:45:35 GMT",
-    "source": "디지털투데이"
+    "title": "AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成 - ITmedia",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mTkxRby1Qc1p4WGYzWVk2VkxwUjh3clNNVms1SWE2SnNUR3RVcDZOOUJsa2F6ZXJORG5SbFlhQzc1RzVrdEpJWld3SFJTMkVOY0FvQUVOMEM1cVExbEVIamZyM2V3VHE1M2c?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:19:32 GMT",
+    "source": "ITmedia"
    },
    {
-    "title": "OpenAI、聖水洞にChatGPTポップアップ「ドッセン本部」をオープン…「AIエージェントによる買い物」体験を最大化 - 매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZExIRlZrYm12b3lsdTVfdm80Q0ozMWt5RlRVeXJmaFBCS3dFazFVNjlJVVc5VGl0NF9hQklybU54NkVYOE53eUpIMA?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:07:00 GMT",
-    "source": "매일경제"
+    "title": "AIエージェント「相互運用可能に」呼びかけ OpenAIやMicrosoft - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10UUFpU1NUcGx1WWlfQmVxa0VZdTBnOVNEOTFLTHJGYjF0TTRRMUJ4SmM0N2tZWTNkSGpqUFZfc2hQU3lhNXhzSVVCNW1odGhKa19oNGYzbEMzSGlBUjNrOEhINlZhdFlTLTBnbw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:51:46 GMT",
+    "source": "日本経済新聞"
    },
    {
-    "title": "NSA、機密性の高いAI暗号研究に関するセキュリティ・クリアランスを検討 - Unite.AI",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdlRWSmJIdXZmTUt0YWw4VXMxRmthTlFqTjRncGh6dEFIX0tVa0tTOENNRUVWWTNSdm5Zb0I4YWZCZnRTU1c5VFNPV0o3b2hCNU0ydEd6YWtwUVp0SlFsQUFKMF9KbkZ3TWJaM0VidTJJcl96TDk3V1hVOFVRUjdia2tTc1JhcDZOQy1lRmRZTXJNVDVlc3ZicA?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:57:06 GMT",
-    "source": "Unite.AI"
+    "title": "OpenAI、Notion、Microsoft、NVIDIA、AIエージェント間でコンテキストを相互運用する「Interoperable Context」の推進を提言 - gihyo.jp",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTQ1hpdHphX3lEeHVWX3A0aThnOTBKSmNITXRYQy1aOU5yOUgzUnZmNFNsVjhOSFBiYVNZaU84bXFZcGxUUUN2RWFta3lENDJIRlZJWl9BaTlWVmVsUWFFQTREaTQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:23:00 GMT",
+    "source": "gihyo.jp"
+   },
+   {
+    "title": "アンソロピックとOpenAI、AIモデルの防御は「SL3」以下か―国家支援の攻撃に課題 - 財経新聞",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zY3JVY1l4NUdMOW1pUENtOXJMTjYwSVJpSWtaYmRnSEt4clZ3NEZMb0NlZFhGanJGRWZEdG95Z291OUExQ3dNclUtSGxtVmpkMXJMOTVqbmZZZUpaUWNxZDhaM3doWXgz0gFoQVVfeXFMTTNjclVjWXg1R0w5bWlQQ205ckxONjBJUmlJa1piZGdIS3hyVnc0RkxvQ2VkWEZqckZFZkR0b3lnb3U5QTFDd01yVS1IbG1WamQxckw5NWpuZlllSlpRY3FkOFozd2hZeDM?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:25:00 GMT",
+    "source": "財経新聞"
+   },
+   {
+    "title": "Google AI宣伝ツール「Pomelli」3つの新動画フォーマット導入 - Jetstream",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV25rb0FQc19XVHlpZ01odlpKYWdmR05jcWlRUmttVERwOTBKdXgxa09qbHhWRUxCdnVDcWZXLW1wM1ZEVFJuaGt2OGhCd0x0ak1OMk1YclNyRVdNbm0ydUF1U2ZyeDBmbjJrNjExNWdZYUhCZ2pHWE9aX0ZyTG9pUEh0X05qVEczQUZLQmRYQQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 22:50:47 GMT",
+    "source": "Jetstream"
+   },
+   {
+    "title": "OpenAI・MS・NVIDIA・Notion、AIエージェント間の情報共有の標準化を目指す - Impress Watch",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kWjhZZE13OUlkRWFzTEFWcS1kd3pLMHFIZnZmcVl2OXBwMEhfZ0pGZnVXM1pjc2lUYm1IQ2lRNkxFUllMcndjalg3MVJQcmlEV2NtUzFDSW5jbzFleldCTkozaUk?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:18:21 GMT",
+    "source": "Impress Watch"
+   },
+   {
+    "title": "AnthropicのアモデイCEO、AI開発停止は「中国参加が条件」 - 現実策は「1～2年の減速」 - マイナビニュース",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54VDdnb3UzaWtsUl95dDY0UHZqZHcyX1V2YXN6YjRydUl6YldKa1BtY2NDVlg1cjV4bVVYQXhIazQ0cmNBMmdyYi1NbHlMN3hINHhFdVhlQW04Ry1zZDAtNC1keXdXUWp4?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:26:52 GMT",
+    "source": "マイナビニュース"
+   },
+   {
+    "title": "AIエージェントのサンドボックス脱出を93%阻止 — Anthropicが「罠の認証情報」を使った検知手法を公開（脱出記録セッション限定） - ai.freelance-job.com",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fTC1LWW5uV2R5X2JkZi1ud2NSSjFzclMzRkFreFJpTUhib1VhLXptWjhPUDVDbnEtQThQc0NSMV9CWlVDYzFqU0Z4WTJpanJPQURCdEw4TmpqUXdhNEdwc3oyU21DZ01ISEd2Z3BR?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:35:08 GMT",
+    "source": "ai.freelance-job.com"
+   },
+   {
+    "title": "OpenAI・Nvidiaの「AIエージェント標準」推進でKOSDAQ関連株が相次ぎストップ高 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vQzZPVGRRREppbGJnZUxyaU16c1phZUNFMi1xWFk0aE1RejcxOTJ6UnUxaFQySFREZWNFejlMWDU2MTF4em9BUXl6WFF5cnVIZkQ3WGc3VjhFeTVjUmlwU2FlVzljNFFxQzBVSnh1N0pHcVAw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:25:00 GMT",
+    "source": "BigGo ファイナンス"
    }
   ],
   "semiconductor": [
    {
-    "title": "今朝の注目ニュース！ ★キオクシア、日本ハウスなどに注目！ - 株探",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBORDNFYUdIMEdzd3hlb3NZeG9wWmVwOU83dUJ3Rk4wczBPQThiR0REQmdfNkFSVTduNDc3YTF0VUdDRkpvNzM3NklKcDZyOFlGZEl5NG9QV2pPUGc1bnNSRg?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:30:00 GMT",
-    "source": "株探"
-   },
-   {
-    "title": "キオクシア、目標株価の引き下げ相次ぐ 大規模自社株買いに注目も - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRThGLWJnNHlnWGI1dFhHOENUb0xRQTQ5QTN1TlRZaVhXR0dadlZPTlZiVXBFZ0luOWZxcUxqdldTTVJaNkgxOTRSdjRnUzYzN2VnMmswVkx6MmtrbDBaX0dnZXVybmg1V01JUg?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
+    "title": "ラピダス協業枠組み、新たに20社 アドバンテストや日本マイクロソフト - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12RTlZaDdpa243TVNtZkNjcnhtWXNpblo4enRWZ3hHcVJtcm9fZ09FYnhPZThEWkF2M25ZSW51NDdleEhKcWFRZ0xFRmZjajBwdWZoOU9tX3ZZM2d0NDlnWmdsY1JxNXJjZFY3NQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:00:00 GMT",
     "source": "日本経済新聞"
    },
    {
-    "title": "〔東京株式〕値を消す＝半導体の買い続かず（7日前場中盤）（時事通信） - Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90dFNPYUpCSlZzNE5IZXB5WkFaNTdVdmU2UTFoQzZ0Q0JTd2N4aHBVX0M0WFkzazItd3lTWWJKOWVQbnc1M3Q4SkVSLTMwUmtWUl9MUEZxSElZWmdUYWtScHdNbENVX0gzUzVVbW5VbHFWZm9EVkxpTk9vd3FYdk0?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:30:22 GMT",
+    "title": "ラピダス、工場は動いても量産まで進めない？ TSMCとの「決定的な差」はどこにあるのか - JBpress",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aMHZKZ3lBTzFLbTZrcGRUWWF3d2xsYmE1b3V1NFhlUlRlTzhCT2VjR0c1NlhlTF9YeTFjeW5CVGFvLW41UzV2Mzh3enNMZXQ0S1pId09n?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 21:00:00 GMT",
+    "source": "JBpress"
+   },
+   {
+    "title": "最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充 - Rapidus株式会社",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HTVFkcXl1NmVGV2QwdWNlNUFSTDFyN1BuRUFhd2Vra0pwZkNxUW5PVHpOc1hISEZRdEJ2eHdMVVVhYUQxV2ZWd1YxU0NFemptTzN1amk4RkhuVzdRQ0hGYlZ4T1VvMk96?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:03:36 GMT",
+    "source": "Rapidus株式会社"
+   },
+   {
+    "title": "Rapidus、世界最先端の半導体製造技術を紹介へ…SEMICON Japan 2026（レスポンス） - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDNDlhanRqaVp5Y1F6V2pnTEE3ZjJ5Undfd01CMHpUSGhrSmpLdFJtOEtBZWVZVjhVQkRIVGloS3otM09QazY3T29EWlI2bThSRkkxcmJ3Nk5sTkxmbUZTSC1LOHpOeEN2RjI3U05nbDd2NHdWN2ZQS3drbUttczQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:30:03 GMT",
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "キオクシア AIの高精度視覚認識と説明可能性を両立する新技術：NeurIPS 2026に論文初採択 - EE Times Japan",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wak5EeUxta3EyczZXaVQ0anhjWXRNcEdsZm5ObUo4NnN4MDkyMEkwekxlUkJ5N0xEd1A0aXNXNDhKRWE4Tkp5YnMwVlN4TURTM1dCcjc1TTkyVlhIQ3oxZGJYeDBENW9lbUhnZGhpOA?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:00:00 GMT",
-    "source": "EE Times Japan"
+    "title": "午前の日経平均は続落、半導体関連株が下げ主導 一巡後は下げ渋り - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmFkMXdtbTNNbjZ6aWNua0hBbmxnTzR3WVBQMXVrdXZJM3VUMk1iQXpMUUJMUGpNRnpIc0JlRmFVLVpwX25FT2JKZjhCTE9GT3JOenU3WXFZS1lwTXNEZC1HT1Njb0IyMVVjOWhnNC1HWDVVbmVfVzI2Rjg0MEF4QWF6OS1mdw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:31:57 GMT",
+    "source": "Reuters"
    },
    {
-    "title": "【株価指数】半導体・AI関連株、米FOMC、日米政治動向など - マネースクエア",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EcS1lRTdzZnBDdFZGQUE3OWVCZ2N6a0RxVEdUc1NUbXIwNEZFbFlFc25SQUdHWlc4X0EwODhGOGdiNTVmSVB6bGZEVEluS2ZGUFBpOQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:46:00 GMT",
-    "source": "マネースクエア"
+    "title": "稲畑産業、半導体装置の保守に強い電子技研を子会社化 アルバック成膜に続く一手 ｜Seizo Trend - ビジネス+IT",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mU0l5bFAwUlNKOE1oRnRHSWhxbTRCdDlfbmhpWEhQSlhvQWFxWmVuY0ZBcG9ZeE1wYlJzeHhvTmJfbjYxQWZqM1JhcVo5QUU?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:05:00 GMT",
+    "source": "ビジネス+IT"
    },
    {
-    "title": "TSMC、米国で最先端「1.4ナノ」半導体も生産へ トランプ氏も起工式に出席 - CNET Japan",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPOE12WmlCSFZGYTNFUUszc2JySk5BWi15ZXItOXdsbU9SakpIZmJJRDRMR3gxZ00tT280b1pndUpkRlJ0SkZHLUt0N2kzVU02MEE?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:37:00 GMT",
-    "source": "CNET Japan"
+    "title": "AI進化の新たなボトルネックは半導体製造装置、TSMCがメーカーに増産迫る - 株式会社エクサウィザーズ",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fUGdoODNQbEo5b2I3MzFLSURycTVmZldCOTJ1VmhybFpFRXBfUFpIckkwNjlGZHprdWVIcW15YUxLWnBYd0RnYW4yN1lLcjJpUDY4czJ5QnZKNUprYnVrR1RnaW0xMGVH?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 22:59:31 GMT",
+    "source": "株式会社エクサウィザーズ"
    },
    {
-    "title": "キオクシアHDが大幅反発､2.2兆円上限の自己株買いを好感 - 四季報オンライン",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rcjMyWEhUTHh0RkhzTUlVRVdUb0VOUW1UanVCaDRocnIzV1VIeEZMV3RxNWg2b1plSjJSSFNycG5ST1BJTnUyVk1vV2ZKTVg3TE5saGxucw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:47:54 GMT",
-    "source": "四季報オンライン"
+    "title": "エヌビディアの独走にほころび？TSMC、SKハイニックスが顧客リスク分散を検討と報道 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zTXlOcEVTZWs1MlhSU3BkVW9FM2tCZUpoWHlHcFVWOWMxVHVmdEEzWnNBRDAzYkVQdnM5WVpPN0xMV1ZFQ3VhZDFsRDJSNF9vU25QeWZBeF9MU1ctcndoQVhWUWM1ZTRtT2J3R2hiZ2JVa0RJ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:55:00 GMT",
+    "source": "BigGo ファイナンス"
    },
    {
-    "title": "日経平均、大規模自社株買いのキオクシアが支えに（先読み株式相場） - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PUTR6ZVU0RncxZDhrazg3OTYySER4a1VSblh5SVJ2RExWd243aFhsa2JVMENsd2xhcmRhaVlRWnVRWk96NUxWblkydjBjWTlOSVlhVzhmT3RoR3c0c0lZQnFwUW5NaGZYNjNmSw?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:30:00 GMT",
-    "source": "日本経済新聞"
+    "title": "自動車各社、半導体不足の再来に身構え AIデータセンターが供給吸収 - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlFjSkhTSlQzU3UyZjhycWhTWGNrd0FucF92ZHNEZEZOdkRFWFpYU1R0empQWkNVRUxyTVpkZ2JEdno5TlVXa1NxRlFMTTJMTHlZVWRTUGpkMmxCMnh5bGRxWE9ucFc2RGFTaldpWUlfenJXbGprNEUtZks0TUZTZnRialVLeFBBNV96VUNGbXpoeDZJS09UMW1wUWpJMnlrNExFWVlmV3hGQzZzSk5WU1Zn?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:50:00 GMT",
+    "source": "WSJ"
    },
    {
-    "title": "＜特別気配＞ キオクシア、レーザーテク、コクサイエレが買い気配 - 株探",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tODd0d1hZbTZhQ0RQbmZyQkxWVm9VNjl5dTYzNThabnJoMWhEU3BpbnVoRmZPVVotZThob0NXRWtGbjFiNndYaVo0NFQzYjFJbTFucXY4RzVwQmVEYVptYg?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:03:43 GMT",
-    "source": "株探"
+    "title": "就職するなら絶好調の「半導体」企業？ 宇都宮大生も興味津々 - 下野新聞社",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GQkVBY0tnV25GR3dGYkd4X2wxWkpmTGVtdHB0bVJYY3JCUTNFeTN0WXJkeGMyVlk0a1VsVERoMzhfRVBTSXhySmxGWlVxX3R3d1N6SzFCMFZ0cmM?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:31:01 GMT",
+    "source": "下野新聞社"
    },
    {
-    "title": "大日本印刷、半導体の前工程から後工程までの製品を紹介へ…SEMICON Japan 2026（レスポンス） - Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ONnB5eXdZR2psU2RFVGtJd0NreDFoYnotejhfOFIwclN4UjdLX040ZHMtbkFwT3NnYU83NEhua0RWWC0xT2pMWHcxOFc5QjYzZjNGajZiWG5JN1MyRWhiMXp5STJOVWM3eW1HTTlDUklxV1F1cE1fTUJlZHZqaDQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:30:03 GMT",
-    "source": "Yahoo!ニュース"
+    "title": "産総研に半導体設計拠点＝企業や大学、割安に利用―経産省 - 時事通信ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzc2JsYXpRQ01DY1p1dmJFVUJ6VkRQNXhKUGNYR0toVnFLMjlBcnRUUTJKcm8tR25HVHpRNkFOUWhBQmlXVFpZek1DRWQySW8wazFTcg?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:07:00 GMT",
+    "source": "時事通信ニュース"
    },
    {
-    "title": "AIスマホの発熱問題を解決、日東電工が薄型半導体基板を2029年度量産：材料技術（1/2 ページ） - MONOist",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4N3BQdzJxWWtxSUVsdnkxYXJGZDdWMFVBXzYtNExlSzVwQkloT09LdWMwRFU4RlJ4M1dzQnRoUkVQMGhjWFRiaHM5UU02eUItNjhBOXhqVWJuUzRfbEZ0d2FiQTdHb0UwbTJyU3BZMA?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:30:00 GMT",
-    "source": "MONOist"
-   },
-   {
-    "title": "日経平均は462円高でスタート、キオクシアHDや三菱UFJなどが上昇／寄り付き概況 - 株探",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHMTlHS3JxbEtNQ0ZkLV9Mb0IwbHZ5UnJfNkU1REM2U2NoV2w3cFUtYU9lVEZodlNYVkhCT0ZQc1dzLWtkakVEajVYRkFzdVp3a0E?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:31:25 GMT",
+    "title": "話題株ピックアップ【昼刊】：浜ゴム、ソフトクリエ、キオクシア - 株探",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01cWxQRk5JNklMdVd2dDA0YkMwOWZFaDFHX09valBaaG9RQmVDb1gtOWl4RkkzeEZpUjJRdVFTQzQzTFZCS3NoVEQzY1lDV2NOWFRwbTBmRjJkZWZqekROSQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:40:35 GMT",
     "source": "株探"
    },
    {
     "title": "野村 世界業種別投資シリーズ(世界半導体株投資)【01313098】：基準価格・投資信託情報 - Yahoo!ファイナンス",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13U2tSeDgwM2x6NWhvM3FQd3VfcU94dTd0MFRoUFVUZVZGOGNpWDdXQ1FoQk5kSmkxWHpxNkZyWDJoWjVrcVNZNWh4WWlVMUkxMDZHRA?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:25:58 GMT",
+    "pubDate": "Tue, 08 Dec 2026 02:43:02 GMT",
     "source": "Yahoo!ファイナンス"
    },
    {
-    "title": "三協立山・黒畑社長「工場増設、EV減速を半導体が補う」 アルミ材販売厚く - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qS2VJemwyZ2VaMnQzWEp1b3h0NEFDdk14LVdfdHJETGlBX2tqQ3A3MV8wQzdCQXFKTWtmcEFzUXhnU0NNYWQ3LTRKOXFWN1VhTmduM0c1eERYOUpzbnlqUTRlV0pVSEhHYy1ETA?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
-    "source": "日本経済新聞"
+    "title": "DNP／半導体関連の生産強化、埼玉県の上福岡工場に新棟建設へ - 物流ニュースのLNEWS",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVczFLTmt0ejNwdkFiVmwzRV9mR0FWSnB5TFJfQ0Q4dWRfVHlyMUtGZzBfLVdiSGphaU8xYzFYYW1hVXByU01OYjdfdHFEX1BfbDI4SQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:32:01 GMT",
+    "source": "物流ニュースのLNEWS"
    },
    {
-    "title": "富士フイルム、先端レジストに180億円 静岡で設備増強：高NAのArF液浸露光機を導入 - EE Times Japan",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02RkZONkdvM0dCVE1oZ3NjdTNVZ3F4WmNwdDhLY1lack5lXzFlSXVza3hMNXhidUpIV3lnOXlIYkJIZlBwQ1VtOE56N01MenAtQTEtTW9kNnFDbm5fRzVxZXYzYkFuZTdtMEZISkpBRQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:30:00 GMT",
-    "source": "EE Times Japan"
+    "title": "エヌビディアとサプライヤー各社、米国の半導体工場建設は労働力と電力次第と警告 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQUFdocXg5SHJKcWJFQmx2dWU5VFZZSjUyQTRFb2h4UWhVUHJieUZUb1VVTDh3aW1hLUppMDYteDBnbHJFNThRaFJwTERkSTBqRG4yMUd1eWt2NS1ERHdoVVAxRWRRRmxORURNMnBVbEktVm9F?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:45:00 GMT",
+    "source": "BigGo ファイナンス"
+   },
+   {
+    "title": "AI半導体の大型化に備えるIntel　新パッケージング技術とマレーシア新工場の進捗を披露 - ITmedia PC USER - ITmedia",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41Q3ZoU3FTRWwzSHRpV1NZMHcyc2oxZXZKXzdqa1JDRDN4VzFyVGtSU25CT1NzaDd2NHhieUlLMDFWSmVxdG16amVOVjlra3RKa05RMl9jbzlfX1U2RlJPbVpSdGhlUWVVdUppUjNiUdIBaEFVX3lxTFBXUG93OVlFYWFqandlZU1oS0ZrU3RjQ1R5UEt6YTVveVE2RzRQYU0wQV9KVGZnQkZ3aEQ5eHl0bWxfaTBnbzFMdUljT2ppV0tNNWVlaTFaMG5GOGxKS0RuWEFpZkk0RkZP?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:00:00 GMT",
+    "source": "ITmedia"
+   },
+   {
+    "title": "TSMCがアリゾナ拠点拡張、先端半導体増産 - LOGISTICS TODAY",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PNk0tUWNKd2J3LXFBajhKOVktR2VSWWlJYTB6ck1jRnl4MV83M2FmUW1RMmpuNEJ5M2p5VDZ0dnZXZzB2eFdhTXpR?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 22:07:46 GMT",
+    "source": "LOGISTICS TODAY"
+   },
+   {
+    "title": "半導体ウエハー製造装置株、投資評価引き上げ - バロンズ・ダイジェスト",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MM2x4MkF2NzRQNXRjLV9acDd3eEExVHVIbkJKYnVEMkthbE9ZOGVYSkROMWdtU3RFbjVsZVFESWh4Z0o5R1dwM0l5Zm13dw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:45:53 GMT",
+    "source": "バロンズ・ダイジェスト"
+   },
+   {
+    "title": "DNP、埼玉・ふじみ野市に1万㎡の半導体関連新工場 - 建設通信新聞Digital",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SSHk4WFRZOG1xbmZ5cE02MkdXZGRSWTVnSTNla0NDQ2x0NjZrVzVlWlFGZXg3MFQ2MDFTOHp6d3ZvYXBwUW1lbDRDOE1FOU53YVhfTmNn?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:40:15 GMT",
+    "source": "建設通信新聞Digital"
+   },
+   {
+    "title": "eMAXIS 日経半導体株インデックス【03311247】：基準価格・投資信託情報 - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WcnBkNXkzRS1PdnNIWkxieGVIMWw3YjRKMXZON1NIZlpIQjd1Z09ETlVHUWdXUmthamQ3LWdyakFSd1hMU0Z5cWVuSkF3Z0tGY0Q1Vg?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:01:04 GMT",
+    "source": "Yahoo!ファイナンス"
+   },
+   {
+    "title": "韓国開発研究院「AIインフラ投資が成長を牽引…消費・若年層雇用は後れ」 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BNEZnV3ctZmJJV2hSdXA4THpPeHVBOGRLT2RVbWsxTVpCaWJGMzlTXzFyX0FDOGk1Znp0aC1xVWJmNEJzX1htNUVuclRJNndGQUY3Z1I0Q0llakhSVlZCTm9jdmNoU3hadnl3eU1uZzFyQ004?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:55:00 GMT",
+    "source": "BigGo ファイナンス"
    },
    {
     "title": "世界半導体関連フォーカスファンド【09311239】：基準価格・投資信託情報 - Yahoo!ファイナンス",
     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02b3VKZ1V6cWlQdHBWY3BjYWlFcjMzdDZ5NjdPYS1teEd4cVZfUzZfdkhnZzl2d2lIVkRTMjd0T21aZ1ZSYi1hWndSamVZYUt2c09iWg?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:56:22 GMT",
+    "pubDate": "Tue, 08 Dec 2026 03:16:51 GMT",
     "source": "Yahoo!ファイナンス"
    },
    {
-    "title": "NGKが新工場 2000億円を投資へ 半導体関連強化 ／愛知 - 毎日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tbVFaWXByVzhzUmlfS3FOMmJINEVNYlZhV0xWalVMWmVZamg5WnRBVmFnQnlQcWVCaVQxYXg5eUZKaDF1TzRjMUtyWXBXYllwRUNJeWlrdmM0ZUNWNkJCWnl6Mm9rNzAy?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:04:00 GMT",
-    "source": "毎日新聞"
-   },
-   {
-    "title": "TSMCが米アリゾナ第5工場に着工、A14までの先端プロセスと先端パッケージングを米国内に集積 - マイナビニュース",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yRjdDT0RGWE1tRmdDM3pBdEFjWV9HMS10S3F3RjV3Q3RRVVhZcGpwZUE2b2dySG5IaXV4akJBX1VEQ1FURUg0elNYRmhrWVlMYV9TQVQ5ZmVUMlNJNW55SHpxWEh2Q2x6?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:00:03 GMT",
-    "source": "マイナビニュース"
-   },
-   {
-    "title": "新興PEのRedis Partners、韓国の半導体装置メーカーTSTを約24億円で買収 - BigGo ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wYWc5Q3lDSnUzVTlCemQ0ckZybHJ4VF82M1NNN3BweXJsTWZQRWM5bEV1alpHcVVfUHhyOWNsY1VRX3JvV21YbFliNTNkWEwycXhGV0xhWmROQnVjYmZvQWVKVDF1a19ZNnR1d2RDTmNxNTFE?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:05:00 GMT",
-    "source": "BigGo ファイナンス"
-   },
-   {
-    "title": "日本の半導体製造装置投資・調達機会市場：2nmファブ、HBM生産、政府支援による半導体投資が調達需要を牽引 - ドリームニュース",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15b1B5eXp3eWVvZHpoZ0VQNGNDaU5pRDRkQ0d6azlsSjRoTUhzenk2ZmdoTDV5WjBKa1JUaTVKNnZLSi1leWRSR29mUG84ODdtUnFF?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:30:00 GMT",
-    "source": "ドリームニュース"
-   },
-   {
-    "title": "エヌビディア、ＡＩ基盤構築に５０００億ドル投資 - 化学工業日報 電子版",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5oeVZXRlVZcWpjSkJfcl9sZnBLbkZZX0VNWm4wYXRBdDJVSUNscG9mYkRoWUQ5b3c1VHF1UHhUdFhzVFFKTjRyQlRySTBkNzdqZVpN?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:02:37 GMT",
-    "source": "化学工業日報 電子版"
-   },
-   {
-    "title": "トランプ氏「米国に工場を建てなければ３００％の関税」 韓国など名指しで警告 - 동아일보",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aR0hkazRONTRSZHhMUzRkMUdQa1lObFNVSTRhVEZNUmdSdWFnRWRnY2hrdU9rRHhMT05zZ1dRdnRtN0hpZllwNTlqWVYwVlFxeVA1a2R2NHprbXlpTGJ4QlZmR3pkQQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:53:49 GMT",
-    "source": "동아일보"
-   },
-   {
-    "title": "TSMC、米アリゾナ第5工場に着工 先端製造拠点を拡張 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1ppR1VSeUhVRjZidkRkcFNmOG9Ga3JVVWVrV2hxZ3hFWE5GeHNsY1lBcG43TW1uZWVROVJ0cnFVRFdfUTRKMHhnVC1NWG1lQjN3QjlEY2RGN21xd2xxbXIzdFBaUzJhYjgtSWJjMEJpWWZzM2U1U083U3praE40N1A5MFM3dGNUdDZydFFfUnFTa0xIY3UzT09RT1BCeGNuMHBwSlQwY1FIdjBrVTB5Mm5NMDltTGcyZUwwYTJsa05oZDJXcGs2TTN0aDFSek94?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:11:38 GMT",
-    "source": "디지털투데이"
-   },
-   {
-    "title": "ＮＧＫ、新工場軸に２０６５億円 半導体製造装置関連へ国内外投資 - 山陽新聞",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjWm9NZUwzdWtzN2FjZWdRV2hUWTBxeHR6LU1nMHg0VnM4UHpGMXFDa05zTGIyc2FtbnFSal9FblhoV1h3ZllFNktlekFqRVljaEViTUtkdWRiOG0y?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 03:36:33 GMT",
-    "source": "山陽新聞"
+    "title": "GX 半導体関連-日本株式【2644】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdDNtZ2U2X3c4VW9lMVBvRlg2UkljLWl6UER4cWVGYTU5S1piOWhTNEVwakp6bHlLZlZQQjhkZjEyUHNPQjVLX3dWNUtfdmhQTUE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:54:19 GMT",
+    "source": "Yahoo!ファイナンス"
    }
   ],
   "carbon_neutral": [
    {
-    "title": "GX 防衛テック【466A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYaFlXZFFUWmVpNnZjcVpzMDNrbm9vZVRvSjRLOU92QlVnX3dmQ1p0X29fOE83R0NtWWl2RmN4SHlYWXd4UDB3TnYyUURXY1pxcEE?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:28:50 GMT",
+    "title": "GX 半導体【2243】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00eDY0c2tGWFU0djhzOERNbTZWa2VnMGhiWUhKeFhnbWNmYUJLS0p5UjE5OThsQkVIQWpZb0RMWGpXUDhZdHBxSkdvWXl6cXJLTkE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:16:51 GMT",
     "source": "Yahoo!ファイナンス"
    },
    {
-    "title": "火力発電増強の「パワーGX戦略」はグリーンウォッシュ？ - オルタナ",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfbS1LYVVuVDZCUXZPTUNrN0lObkdCbWF4c0JGdWgtalZIQnFXOXcwbkRUZ2NnTVd5aExyYTd3YUNQYmdXdXMyOQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 14:06:52 GMT",
-    "source": "オルタナ"
+    "title": "【プレスリリース】山梨県富士河口湖町とバイウィルが「カーボンニュートラルの取組に関する連携協定」を締結 - 株式会社バイウィル",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aa1UzdEFpTUwxWmkwVWFMRUVUV0lJWkJEajlqbDJpTE1sNDNuNGxUYnZCRnlBVWVnbm5wbFhVNHhidktmZzdPYlpzbzFCdDEwQ2pIQg?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:01:59 GMT",
+    "source": "株式会社バイウィル"
    },
    {
-    "title": "自民党、原子力投資加速を／政府ＧＸ戦略に提言 – - 電気新聞ウェブサイト",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yUThydlNFNmhEb3dRMnVwS3FpdU55TC1WYklyMEtWM2JvR1Z3VWE4bHFsOXF6dTlId0JYMEdaYTRjWVR4UFV5bzZIMl9jTGFmbVgzbVpFbw?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:04:38 GMT",
-    "source": "電気新聞ウェブサイト"
+    "title": "カードゲーム「2050カーボンニュートラル」体験会を開催 - 国立大学法人 岡山大学",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aNHlUelNQSXR5MERxcTNzVVBzc29JN192SkpFclMzUnFzdVdRbFU0R2JtNVhIOUZyXzl2NkJuQXhud1BJc2NhTzFBQ0N2cml2R2JfX1hHVmtKRVNmN0ZpRDNzRQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:41:17 GMT",
+    "source": "国立大学法人 岡山大学"
    },
    {
-    "title": "編集者の視点 「トランプ氏、再エネ促す新法に署名」 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XUTVUR2lFS1U1dzFHazJJMEhxWFBQLXNySmVsSi1YM242akwyNEtiT0NLYk9HZEJUdWJ1NlJtV0lQM3ZkSDVqZHllZ0VVSHNhVlVQVEplQ0ZpTGtkQV9TSGQwZmJwV2hGTUxqOFlHZE9DQ1Myc3k0?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
+    "title": "関電不動産開発・福本恵美社長「事業基盤を生かし脱炭素社会を先導」 - 日経BP",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Zd1NzazQ4TjVFMi1VblpvTlBWTExFSUxtMThkY0k0NVRHdXBLTE9ObWdhOTNLb0l4MnNFanNxdm9ZNmNjQWJpU21UOUZCUkpIYm9sX2pSbkxCRUtyR2szUEN5RmxKODI1MUR0MGV4TWg?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 16:05:38 GMT",
+    "source": "日経BP"
+   },
+   {
+    "title": "パシフィックネット[3021]：新サービス「GX-ITAD」の提供を開始 2026年12月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FM2FCTVZMeDVYeDlIa2Z6X0w1WTIxMk13VnhBLS1Ja1o1MXpkeWRPNmxQOGd3b19nUFFJQ2NKVHM5UU10TVl6SkFrUEhhZDhldjN1alR2Y3hiZmQyZGhhRm9uaE9hSkRnNFE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:00:00 GMT",
     "source": "日本経済新聞"
    },
    {
-    "title": "自民ＧＸ実行本部、国産天然ガス活用など提言案 - 化学工業日報 電子版",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtUl9zcE1EWGVhMVRtMnNCVGdSd0dBZEI4RER3NFlqZlR2ZDcwb05kSnN2cXhDRTlJNnZ0aVdzOTZ2RE05WTJuWmwzejlWSUo1ZGRZ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:02:22 GMT",
-    "source": "化学工業日報 電子版"
+    "title": "カーボンニュートラル目指す中国・上海の「アンタゼロ」 クリス・ヴァン・ アッシュと協業も - 繊研新聞",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05NTMzejJDU1VNTThFT0UxREFEUWxvLVYxYXZGZm9IOTBRd0dVNFVHV0lUMGMyVTR3OWxGc25mMmsyUmladjNMOW1Nb1BDTkt0ZEM1Rw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:59:00 GMT",
+    "source": "繊研新聞"
    },
    {
-    "title": "【JPIセミナー】香川県「GX戦略地域認定を起点とした次世代産業集積戦略 ～データセンター集積とコンビナート再生、新産業形成へ～」11月10日(火)開催 - 山陽新聞",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oNXA0VDZENmdMX0h5ZjdMbFdvcERjMnNsYkI5Q2ZmeFBncWZTTW14MVlzN083b2pjWlYza1lobUEyenhUd1hQMUt4TUczZUtwMFpyWElfWGRyN2xsRlBYampKWWU3ZU9JWmZkdDZ2bw?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 17:37:57 GMT",
+    "title": "渋谷の学校と企業が環境を考える「GX SHIBUYA FES 26」 鉢山中も初参加 - 東急・東急電鉄公式サイト",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRVVhZko3X3ZROFJuMEYzNEJNX0ZwMk1rVi1Uc2U4akpjSzNYUzM4ajBFSGtZR3lmWkRpbzQzYXRKUTdsN1pTZEZEZnVyX0NQZloySVNSR3JyVTRQQ1Vpb0tiMVJQdHFVVllEaEFRdjNYcVF2WDZQVU5HUXNZaHFsZFFvMA?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 03:00:00 GMT",
+    "source": "東急・東急電鉄公式サイト"
+   },
+   {
+    "title": "国際海運の脱炭素規制、30年開始を目指す新案 - LOGISTICS TODAY",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nRVBEOEJzbEFrQXcwY0l2aHlma0J3eWFycVBjczJTZUd2QWFwRVM4QldUbGl6UmtTekhCbXhzelozZVZKSUtodE1B?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 22:07:46 GMT",
+    "source": "LOGISTICS TODAY"
+   },
+   {
+    "title": "隣接事業所の太陽光から受電 ＮＴＮ岡山が脱炭素で来春開始へ - 山陽新聞",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5td25GMk5vSE5JZTY4Yl9tcWltTHJVQkxTZGViSFZ1YTFjUjZoSUpGaDVOZk5HZi1xQ1ZvdVQzVGo4NElBekZpYTlzTDhhMV9MSlE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:11:29 GMT",
     "source": "山陽新聞"
    },
    {
-    "title": "画像17 / 19＞夏休みの自由研究にも！銀座でカーボンニュートラルについて楽しく無料で学べる「GINZA 456 Created by KDDI」をナビゲート - ウォーカープラス",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNzlPQnhmc3NJUHJNZFN2WnRzcm9yMW53TkQxYXh0MzJBVzVrVkRMMjlEakxkYVgtWlJvTDl5aGNzNnVzMThFTFN0bWw5T1hvb05RdGlJeUpnQWpRNGJiTGVSRExSa3F4UFVJb3FB?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:39:41 GMT",
-    "source": "ウォーカープラス"
-   },
-   {
-    "title": "GX チャイナテック・トップ10【404A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54VldHeVYxZ0ZqeGRkZEhqUk5iOWhJR0hnLVdfTW92bll6eGxnU3poYVd5YUJ4Zlp1TXJUUjJDOVF2Slp6YXZoWFJhU2VTZW40eHc?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 14:51:48 GMT",
+    "title": "GX ロボティクス＆AI-日本株式【2638】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OaFlHQlRiMmVPT2xwZGpQcVRmTHp4S1JCV0dtZnNCSnhFMnBpYS1LVm9NTlVfcEp0NHhCNk9vcE1VOVlzb1k0N0R5enJQWUtZNUE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:22:24 GMT",
     "source": "Yahoo!ファイナンス"
    },
    {
-    "title": "第86話 デュエルの花道 - TVer",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XQ0ZTYm5HU3BRTzU0SWZ5aU5Bd0hSTlJVSk95dEtYWmNMczFWY1dvZVlJTUUxbzh2d2YxMnVXeTM4eEdzZ0E4MzJnMA?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 10:19:48 GMT",
-    "source": "TVer"
+    "title": "未来の札幌・北海道を知る！よくわかるGXセミナー＜GX・金融／AI編＞ - 札幌市",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkdnhwT29HRDdpNHd6anA5U3IzNFpiTDFlX2stTTIzOG1rX1RYZGw2SkUxU0lQZ3ZjSFVyRmFmYWg0NVEwVDlOU2cwN2h1NzkzMTBJRWVRbw?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 09:36:21 GMT",
+    "source": "札幌市"
    },
    {
-    "title": "【府中市】パナソニックエレクトリックワークスと八王子市が脱炭素協定を締結 - 選挙ドットコム",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YbDVpdm1lYVJZSTV1N0pyWDJvNzRoZWNkQXhrZlNLdDZkN1VrYjQ3WWRSbWtwc0VUZ1FPNS1QSWJzY3N2QVRSbE9BM0dhTExhZGJwdTY3ZVItbkJUY2Zr?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 08:03:29 GMT",
-    "source": "選挙ドットコム"
+    "title": "IMO規制、日本に手痛い再決裂 脱炭素船の先行き不透明 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15X1dJWFpuTjY0dms5RmdBUllFTWhCYWFPcDNwb3djTkcxWlN1ZlAyNUFKejBYMjU2QU01QXhRZWRvclhfRlhVZHJNUHFiS3RLNERXWFRmM2xCVkFkdzRhRXhCZFFKbEFpbnFTSXBvVFFrNHZjSXo4?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 20:00:00 GMT",
+    "source": "日本経済新聞"
    },
    {
-    "title": "服部製紙、AIを活用した工場診断で省エネ・脱炭素の可能性を探る - 朝日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93NVhMUlhZZ0NYQXR5d0J0SElJYWltSjdQYzdFa2ZMVi1SZEl3T2g2Y21LcUFTLUpHR3U0XzFud0o1eTN2b01QTi0tQTdwTmNrZXR5c3JhLVUwUzA?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 09:51:13 GMT",
+    "title": "官民学の“ハブ”を担い 洋上風力発電の産業振興を目指す - ウインドジャーナル",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1DQ0NRMGZlSnpQV2pkVVdSMUMtOFdWclhxYmM4SVRMc3FkUUlpcTV1V1VOQTBjeTRWMHlaa1d2NjN2cEd6?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:17:06 GMT",
+    "source": "ウインドジャーナル"
+   },
+   {
+    "title": "中国洋上風力発電の設備容量が5000万kW突破 世界の半分超 - 人民網日本語版",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CUFhfSjRjOWxuWm9IZjhDTmI0SEJwMEJxOGV2LW9KWFFjU3dIUUw0bFlaMXRwOVVRenhoa1R1NS1KQ2poWk9ndXNwSk5yaWNzbm5maHpkbmFod29qRkF6YUEtYlNqZHM?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:50:00 GMT",
+    "source": "人民網日本語版"
+   },
+   {
+    "title": "使用済み太陽光パネルのガラスを水平リサイクル AGCなどが実証へ - 朝日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHSVoxVzB6SEEwTXR5aW9HbVlCMFd6TFNtamhXY3pxekVOaWtFc2wxN2djQ0gyR1VZOGtRUWM1UVJkTWkxMTZzRFo3NGFWRXVlMEpDeVdMbnlxMjdTRlh6a1pCZHVyUTQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:30:00 GMT",
     "source": "朝日新聞"
    },
    {
-    "title": "沖縄に集うGX企業、パイナップル→車部品に 資源不足逆手に - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OWmswN0lPYmgyODM3SkVNVWRORmF0UTdnMHNHQ2F5eEMyQlhBM2k3RTZBN1JIZTV3QnVUWW1nZ1ZiNXhVeVpLNzhkMHNQQkNsenY3SGxGdHFFWXhaVnFWcF9NX3VCdWhKbUhBUQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
-    "source": "日本経済新聞"
-   },
-   {
-    "title": "韓国、水素商用車市場の拡大目指す…経済性の確保が課題（ハンギョレ新聞） - Yahoo!ニュース",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01V1lLWXFNZ3BrbTFud05DTGpNZjBteDdiWlZiaGNPRUh3ZXh0VWpIams2VTJZNy1CRENNZEEwaFdQLUNyUDRQb1R4WTJLWXpOaVhnMDZpY0ZTSllhblRybXJCR0R0SUw1RXNWdFhKdDVlSm9xOUZuMm50QjhveWc?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:09:10 GMT",
+    "title": "豊田通商、独企業に出資 アフリカで水素還元鉄 太陽発電由来（日刊産業新聞） - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXdZei1mNzlxVmRvNVJsUnVITVU0VWkxZ1hPU0VVQXhULUZydGY3NHlQOUwwaWMxd0RaYVBQbXVVZ29QYUdEd01wN2Q1Q2ZLVjJYYlZMNktuMEFRNDRqaGw3bTdUYkpnbHBBWC1VeG5nal9ZOHh3RHRrV25FakZmRm1jeFpNZkZ3RjM0UGpR?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:29:51 GMT",
     "source": "Yahoo!ニュース"
    },
    {
-    "title": "水素燃料電池船「すいすい丸」 船内見学イベント - 東京都港湾局",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPamphbkI3ZzJySzJpb2ZnRm4wVFUtemw5WWFkZHdWLW5UTUpSRzJCamxjajR0dmI3aUJSME05UGhSWGJjRjNqLUFuMUtjTWdZMUZNcS1COUE5R1gzRTVXbzNGQXR5b1U0M0dfNGk1czFRQkxqbXlTcVVoUmMxaHRwcG9XcTN0NDQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:16:55 GMT",
-    "source": "東京都港湾局"
+    "title": "中部電力とTEA ENERGY、茶畑活用の営農型太陽光を共同開発 - 日経BP",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjB3TVlZZ3Z3aXphYXFocVY1cVRMNXV1QnZOS2o0Z1o5UEV6NGhicHpTQmxRanA4amdUQWxkZDRfdi1WcGc1SVlaNEhRRmJSa3lBNXhJc01YbG8wU0M4enIweTlESHpqa3dKVjBZS2x0UTM4VzZBRG9ydTl2UllHcXJpcFFENzBBVmpTa1g0OTh5QQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:27:08 GMT",
+    "source": "日経BP"
    },
    {
-    "title": "英国の洋上風力で送電事業 キューデンHD、25年間運用 - 日本経済新聞",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaR3dzWXIwUTNVZlFMS0RMS0pOSktrWEdZc1VKenl5aDljSTVtamxlalFuaEpMRmlzdjNZMnVZbFpfUk13T0M5MWE4NC1fYVpWQUhCcVVXRUFDaXVuaDJ3QjdoUzFCY25oVU05THA4Q2ZlSXNIbzRV?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
-    "source": "日本経済新聞"
+    "title": "住友商事やENEOS参加のマレーシア水素事業がとん挫－補助金の問題で - TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41cGpfNFUxN3ZNcjFyV3BNZ3ZvQXBMT3NkajZyQXc5UUpYdWRmM0pEclZESzI1S2JOMEN3UUtQaWRGUlJtZVY5ZUdtbi11NlN4ZV9LdGR3S2VnRW1FajN3ZU1sSDBRb1E?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 02:56:00 GMT",
+    "source": "TBS NEWS DIG"
    },
    {
-    "title": "ピザを焼き、サウナを温め、湖を走る。フィンランドの街・ユヴァスキュラとトヨタが挑む、水素の社会実装 - IDEAS FOR GOOD",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWdUY5VGhScUtJdU9mVUpvRTliX0x3cXJmaWh3VFFQQVd3dkJEOVlKc2Q1MDI0QzZFVjgzUVlyWDQzeG9hQzZTdU12WjhrYUdZYUNkeW16WGgzRnNLUXB1QWpocnpSMjdZMHZlUDI1bw?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:05:31 GMT",
-    "source": "IDEAS FOR GOOD"
+    "title": "洋上風力関連企業誘致へ、欧州視察を報告 「秋田風作戦」総会 - 秋田魁新報電子版",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SU0NYVEJDRjA0S2NRSE10THVCTEV4V1Fpdm9JWkdSU3FNaFVHUjRieTZ5YVdzX25URWF5UWFkZWhzSlJ0MkVXUnVyNU9PcG9UZHkxSjlJQkdsT0t1dUY2cVJR?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:30:00 GMT",
+    "source": "秋田魁新報電子版"
    },
    {
-    "title": "Ｊパワー、ベトナムで屋根置き太陽光事業 – - 電気新聞ウェブサイト",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xSjFCbTN0R3J1My1jZFN0YWwwM3JpUVNTamV0VDR3N29CaUUxYkZmOEllcFpxSWtkakV2ZkZfbnFjS08wRGhhZHBLMUc2VXdlcTZlbWZHTQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:04:38 GMT",
-    "source": "電気新聞ウェブサイト"
+    "title": "千葉沖で洋上風力環境調査 - 山陰中央新報デジタル",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMY2ZzQXlZcFc4YWI5WUs1V0VhMFp0SHUxOHlpWmpEQnpyS3kyUkpuVC1acTQyX2VraERRZlpETjVuM19iY2lMYnlKMzBrUGN4LXo5WUhUeG9hd00?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:31:01 GMT",
+    "source": "山陰中央新報デジタル"
    },
    {
-    "title": "中国の洋上風力発電設備容量が5000万キロワット突破 世界の半分超を占める - ｄメニューニュース",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1ljSGtSN0hEVFRUWGh5OE5aVXZSWkhHbk93bFNRaEl5M2w3ekcwS3hnczRpbjNPSkkxNEw4OG1Temhub2Q2anh5YVFXQ3dHSjlWNDRCaVh6YmJWdGdlOFFzYW02NHFNd1I3ZFh2ZVViZGY3bjZ6ZnllWFFyTTN0ZnBVUnIxcU9OOS00VdIBjAFBVV95cUxNa1ljSGtSN0hEVFRUWGh5OE5aVXZSWkhHbk93bFNRaEl5M2w3ekcwS3hnczRpbjNPSkkxNEw4OG1Temhub2Q2anh5YVFXQ3dHSjlWNDRCaVh6YmJWdGdlOFFzYW02NHFNd1I3ZFh2ZVViZGY3bjZ6ZnllWFFyTTN0ZnBVUnIxcU9OOS00VQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:30:00 GMT",
-    "source": "ｄメニューニュース"
-   },
-   {
-    "title": "役目を終えた水素タンクを、地下の雨水貯留槽に。大林組、資源循環と雨水流出抑制を実証 - digital-construction.jp",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1udThOaU0yMjJEbDdURk9TcXNvRXM1R1lpdGU4XzNuOXVlOWg3eUhsNE82S1I2b2dMc3lkYlNVMkxjSWQxelU0UF9VSDUwWmYwYU9Z?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:03:37 GMT",
-    "source": "digital-construction.jp"
-   },
-   {
-    "title": "広島大学発ベンチャー、良品計画などとと連携 太陽光発電所でコケ栽培 - 中国新聞デジタル",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvVENxWk9KbDNtRkhGcWZsTVhGSmdrcERpZUI5QVhIMUc2cmtHNlZWVFNRZGJ5WVEwcXFRam5xSEU2RFpONG9TTFhYMDhDOE5PMy13MFNqdUZVUQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:30:00 GMT",
-    "source": "中国新聞デジタル"
-   },
-   {
-    "title": "中国の洋上風力発電設備容量が5127万キロワット突破、世界シェア過半で5年連続首位 - BigGo ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yQWs4OUpBUHdieTJiaUkta004eHFmSjExZDVZTlVUS0ladktoTGlneDJrMVJqSDhMVEFsLXdFYUZmN1ZoOUNQaUMyNjg5ZEN5YWVDOWZ5bWlOQ1E1WVBXbGZxbG1RdUUyOWpBc1pCbkcxR0NS?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 11:55:00 GMT",
-    "source": "BigGo ファイナンス"
-   },
-   {
-    "title": "大林組／使用済み高圧水素タンクを雨水貯留槽に転用／高強度ＣＦＲＰ製で埋設深度拡大 - 日刊建設工業新聞",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1BSjBYRUQ3Y0QyN0QyLWZwVm8ybXhpRm83M1F4WFkzc0h3cXN5SC1Lbk1QSEVqcjB6VzlpcXQ1Sjdhdk5VXzlR?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:01:12 GMT",
+    "title": "東急建設／大分県臼杵市の太陽光発電所の事業方式をＦＩＰに転換 - 日刊建設工業新聞",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBTd2dxTC1SWF9UYWxYckk4Rnp1N3RCdXc5QUJMTFNPN3h5WkNwTWh1TUtRSEt3UlJkb0prN1lkNFhNVXFHVm5J?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:19:54 GMT",
     "source": "日刊建設工業新聞"
    },
    {
-    "title": "洋上風力発電設備、５千万キロワットを突破 - NNAアジア",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9vc2M3UzBJWnJod05rSHFqVFFPOFJHXzZfUk0ydmlVUGFVMzVral92cEJoaFZuVklsZHRRNFd5X1F3R19CSXc?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 15:00:00 GMT",
-    "source": "NNAアジア"
+    "title": "千葉沖で洋上風力環境調査 環境省、２７年６月にも - www.nnn.co.jp",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xVmJ5M0I2b2tOYk9NQUhfZ2p6ZkZWNTIwLUEzTkx1OTRiTkhRZVh5aUh6b0ZSeEtnSGJtRUhFWDJIV3VjVVVqRHNNUURhUklF?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:31:01 GMT",
+    "source": "www.nnn.co.jp"
    },
    {
-    "title": "コーヒーの祭典「SCAJ2026」でUCCの水素焙煎スペシャリティコーヒーを延べ4,500名超に提供！アンケート調査では96.7％の方が「おいしい」と回答 - UCC上島珈琲",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BRTZDTFVNOFNFMjRQYnVIQ3hLLXMwVHBxYk1qcnVtYXBRbzdQMjBuRlhtZ3hTTHVkVlcxZFFIeDk4U21RR0phOGNVNUlPUG5wYm96MzNWMGQ4NU9oc21GSktNcjBYdw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:54:40 GMT",
-    "source": "UCC上島珈琲"
+    "title": "エアバスと東芝、水素航空機向け超電導モーター開発加速 – 旅行業界・航空業界 最新情報 - 航空新聞社",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wWkxNUHEyMDV2OHZZM0h1NnFIS3ktd0dxM2xuOXhuZDVNVVNaRjJQemZuTERBaFZTN0piWkYtLVJ3LU9PVEtzTQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:45:32 GMT",
+    "source": "航空新聞社"
    }
   ],
   "industry": [
    {
-    "title": "AIデータセンターの「2/3」が幻に？ 空前の建設ラッシュ、その先に待つ「残酷な結末」 - ビジネス+IT",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PaEQ1ZzJkaVZoYk0xN3QtczhKMjh2bVlnNnJ4ckRvNW00OGtLeFVVR2REQXZ2Qm1QUGtXRG9SeG5JNHdDckF3NnZaN1NGLW8?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:20:00 GMT",
-    "source": "ビジネス+IT"
+    "title": "ｉＦ人材設備 - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWDhJN1pZalBHU2U0YTJMN24zOGY0NEdsTEhndC15TlRDa19FNjBqMGxFbzlKbmhTMEFoWXFVRE5NcHE2ZWh2SDEtSi0wbEtQMjZMNjYwN2E0VUdRWVNfTGVVYmpEZG1rUkJGQ2pQQ1lwUGVzX3hQTzNNU3psTXNVNG9fcW5SSHRHanpqNk5qVFIyeUwwNHEyVGJKREVnNkIzaVV0c25qS0RXZWxSRFdBTExrMFpfTVI1NVhuaHJBZFNxQzdmaVE5U2Q3TGs?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:30:00 GMT",
+    "source": "日本経済新聞"
    },
    {
-    "title": "米、パトリオット増産の日本政府要請拒否か - 沖縄タイムス社",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLdzNMd3BXSzdyc0s3cmdWNUFjYUhYZVNCb1l1V0ZOS1JYb2x1QzBLVm15SEZIMng1M01nUEFfZU9wd3NIQ1RoYXBpMDktYkV2a3h6M1dCS1d3eWhiTkE?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:08:12 GMT",
-    "source": "沖縄タイムス社"
+    "title": "実質GDP下方修正、輸出や民間在庫が押し下げ－設備投資は上方修正 - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zb1loTk9TbGVCb2hnU0NORUxfeVV6a3RUWmhxZkFlS25zSThRbXZiX3Jla0lPSVhLR0NkQjVIYVV0U2V2cDVCOWZwN0VIT0xDdHFUSG01YnJxQkdVc0p1TXhyU0FCVXJyN3UySHhSZTJXNVE?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:51:17 GMT",
+    "source": "Bloomberg.com"
    },
    {
-    "title": "NGKが新工場 2000億円を投資へ 半導体関連強化 ／愛知 - 毎日新聞",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tbVFaWXByVzhzUmlfS3FOMmJINEVNYlZhV0xWalVMWmVZamg5WnRBVmFnQnlQcWVCaVQxYXg5eUZKaDF1TzRjMUtyWXBXYllwRUNJeWlrdmM0ZUNWNkJCWnl6Mm9rNzAy?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:04:00 GMT",
-    "source": "毎日新聞"
+    "title": "独アウディ、米新工場を承認 国内1.25万人追加削減に労組反発（ロイター） - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XS0FoeUw3NEhDLVFJanJIUlhDdXRITTl3Z3NnZVY2cXJkUWJmQmlDSmhtNlZiNldfQlo4STNyNXZEcHo4RXhhN3VEMGhPTGxTNmdVbHpvSUwzQzJ3VE80NlJZaGd5QllkYldxbDVVNzRWWDRxS1Ata3g1X21OM2M?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:56:10 GMT",
+    "source": "Yahoo!ニュース"
    },
    {
-    "title": "日本での誘導弾増産拒否か - 山陰中央新報デジタル",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CMjVub2Y0dkE2SlBWdnZFZXk4YnhYMUR1SXp1cExFejRXV3hCM0hlWTRRSG1XTFctLWc3cTNkMldEOEFVRU1nNEM3V2Fuc3hpTHluNnh3UHFrcEE?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:29:56 GMT",
-    "source": "山陰中央新報デジタル"
-   },
-   {
-    "title": "コメ価格見通し、先安観一服変わらず - 下野新聞社",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tNHVTZVh2Y004b3ZGTWlrNllieW5qcXZEOUZjekc2TzNOU25IcTNWclpZMm5IenFRdldyY05hMmRfUFpXN1NvVzVVZTZXU3pLbHlmb05pRWU0ejQ?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:28:51 GMT",
-    "source": "下野新聞社"
-   },
-   {
-    "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation” - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkdFYmZQcGZzOGJ6OGdYNkwwSWUyckFyb19vV194bTM5VzYxaUhidzl2ZG9ockplcklvRi1CU1ZLRFJHWDNuY1ZmWS1nbUl6SElQTUtGbHFvT01TUW9KUmVJRzk2SkNLMlI4T0FqTDM5eGdLTmRRVE92aXVsay1oTmVad0Y5Mno3dGttYW84Wmsya212RmlIaGYtNEN5Y0RIenNLc0ctR2o3a1dCbngzaTBCZ2hrVVJPbm04?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:29:15 GMT",
-    "source": "TIKR.com"
-   },
-   {
-    "title": "ガイ・アダミ氏、AI設備投資への疑念高まる中でジェンスン・フアン氏が6カ月以内にエヌビディアを去ると予想 - BigGo ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KelduMEVGa2NwMDZNamFvQkV5WHEtcDd1TllfSGJtV2JnNTFRMnA3akpoVlZhSjg3NnB6U2RTSzYyc3ZXb1JYWXFGUHQxY2NDMGlnanM3cV9zQQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 16:08:00 GMT",
+    "title": "日本7〜9月GDP、年率0.8％減に下方修正 輸出の落ち込み響き株安 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WUjZlRGw1SVlNT3FOX0N5c19jNVJlWFl2UnRNMU9Rd0xIQk5DdzRpLXNPVUlHLWQ5emVWRGhkRVd6VGFmZ1ZrSVdpN0lnQklsNEJCYUhoZGp0SWttdzduX2dZc3BhckRCVGFHU0RhVDFxbEJz?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:25:00 GMT",
     "source": "BigGo ファイナンス"
    },
    {
-    "title": "ニデックコンポーネンツ、南部で工場稼働 - NNAアジア",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56aEs0TU5sZ3JLM1E2dFBJMVIyWWpxV3lSamJ2My13R3gwLXBvOFhPT2RyVG1mS0ZhRHlXRlAwSmJZaVI2d2c?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 15:00:00 GMT",
-    "source": "NNAアジア"
+    "title": "独アウディ、米新工場を承認 国内1.25万人追加削減に労組反発 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUU1xdjExaDFVaE5hRmZFOFVCS1lHcTVCVjV6RkhRY1B0R29XRXJKVUtrclVGMDc5cjN4c3d3dkdlTHZabmJLSm9PTVhRVjAzRFBxRjZEZnpwYjAyZUlzUmlEZmttYUhVXzVtM3pMcWtWOWlUb1lYcHRKRFdHRFNzeFk4Q2JNclE?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:56:21 GMT",
+    "source": "Reuters"
    },
    {
-    "title": "SK hynix・Samsung Electronicsの新ファブ投資本格化、関連受注が表面化 - 디지털투데이",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYy1uUEdYUS1Oc3Z3NExpNnFHRXhicVVxLTFHVkpraElXQmpaX1ZwUXg4MDJDa1NWdEo1blhnM1lSSGtaWGkwcTVmMkU4aC0yUFBBdVFnM0FNdGpKYnpiZUZHMWpndE92bXh6OXVfT3YxV2o5RHhETFREaEVRLXc4NjNDN3EwaW5LSEs0ZlVoRWxrMWtBRlhsSHluU3Fpd1FUY040eWJEZ0lPd2R3Z1RrcUQ3bnZ2am96VkF5d3l1VUV0OFg1ZHBuVGoweFJXaDQ0elp6eWJvN3dWa1EwZnhzLU1mVQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:30:00 GMT",
-    "source": "디지털투데이"
+    "title": "AIバブル、債務の全容 - NewsPicks",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBabllJNWdTcEl1dzdCVTg2RFBtaXpwbFNMaU5maGVQR0g0LXlKcUhoa1ZSdzM3Z1ZGZGtGclJsTW4wbHU4eFpydDgyY3FJazRqSVdqbGF1R2ZUQjdSVnJ2R0dB?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:56:24 GMT",
+    "source": "NewsPicks"
    },
    {
-    "title": "ＮＧＫ、新工場軸に２０６５億円 半導体製造装置関連へ国内外投資 - 山陽新聞",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjWm9NZUwzdWtzN2FjZWdRV2hUWTBxeHR6LU1nMHg0VnM4UHpGMXFDa05zTGIyc2FtbnFSal9FblhoV1h3ZllFNktlekFqRVljaEViTUtkdWRiOG0y?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 03:36:33 GMT",
-    "source": "山陽新聞"
-   },
-   {
-    "title": "日本の半導体製造装置投資・調達機会市場：2nmファブ、HBM生産、政府支援による半導体投資が調達需要を牽引 - ドリームニュース",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15b1B5eXp3eWVvZHpoZ0VQNGNDaU5pRDRkQ0d6azlsSjRoTUhzenk2ZmdoTDV5WjBKa1JUaTVKNnZLSi1leWRSR29mUG84ODdtUnFF?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:30:00 GMT",
-    "source": "ドリームニュース"
-   },
-   {
-    "title": "垂水市の「エスオーシー」新工場完成――地下800メートルの温泉水をくみ上げ…ロボットで省人化、生産能力２．５倍に - 南日本新聞",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00X1lHQzV2aGdTYnoxZmRVNEtuUzdZcVdKaWtPdUJ6OVdUdHdhOEZuT3FoWGNXcnU2U0FGX3NyUHlwNGIzdy1KeEJabWkxdWZ4Z2VQRmttYw?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 06:01:00 GMT",
-    "source": "南日本新聞"
-   },
-   {
-    "title": "パルコとトランザクション、資本業務提携に向け基本合意 IP活用の商品開発で連携 - 月刊「事業構想」オンライン",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNanJsVEZ3VDYxU1RtYWozeUU4Mnh1VV9tV1AzZWNhQkhDdVBRN0tlWjg1cHAteDRXWTJGaWVGaVdVemxFRzJVc3c1bWdQYWFqOHpIaVlLeGQwZHZCTTFXMmtFWW5oVjZfRFE2ZHdfRWktNmcyTVZSWldMM3dJY0h3X0JST0hUZw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:17:57 GMT",
-    "source": "月刊「事業構想」オンライン"
-   },
-   {
-    "title": "パルコ、トランザクションと資本業務提携に向け基本合意 - 音楽業界総合情報サイト",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92YmRocEYtTXJpSkJUWHhyUFhTZ2g2SlN2QVFpLUtGYmVsX1QtUW4zNW5CQURTMExpYnV1NXVBT01keWJYUm5CWEFtQTNiQWVlZXNwTw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 01:45:06 GMT",
-    "source": "音楽業界総合情報サイト"
-   },
-   {
-    "title": "トランザクが続伸、パルコとの資本・業務提携に向けた包括的協業に関し基本合意 - 株探",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16bnFqclZiMXBPRmpYRFhkN3ZLR0VCOFNrZ2lxQjhUcE9aYXBGSW9UZUw0TF82d0tEd29hZmlzOExJMUc4QVBZb29OS2xXMFBlM0MwSUc4bkxwbUlUWEdNMWl3?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:06:00 GMT",
+    "title": "ＧＥベルノバが下落 アナリストが投資判断を「中立」に引き下げ＝米国株個別 - 株探",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OcTRXRlJVakhtek9sdWUyWjhIZ2hVYndBYm1mc29sQy14MmxkODlUZ1dRTkpuZzRBWWg0QXUxa1F1WGs2enhPTFR0akVPSGZ6SWc?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 17:02:00 GMT",
     "source": "株探"
    },
    {
-    "title": "セレンディップＨＤ－急騰 ものづくりファンドがエイチアップと資本業務提携(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3IzanN1YW5Qck81MENDZ1pNOE43NTJNZjczRW14T0pCcFJDSFVaNTNZWDJycm91ZkE1czAzSHZyTnQtTTZxcWRTTE1tNVpzUjYyNEV4VHFUVlJ1WEgyWGxwYUxNeldGRDViZGRrYmsxZUdEZjVkZlJWMWhzdHJyMWVaM0VpdTg?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:25:03 GMT",
-    "source": "Yahoo!ファイナンス"
+    "title": "富士フイルム富山化学、ペニシリン系抗菌薬の原薬工場が完成 など｜製薬業界きょうのニュースまとめ読み（2026年12月7日） - Answers（アンサーズ）",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mZkJSclZaSDEtQlpiMU1PVVc5QkIydEFqenFvQTRPTDBUQS1FeEFyQXFFaVAzTUQ0UTlBV0lxTUhvUTlxUk1hbjRhQVViWmdQOWNacjlDQQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 09:18:00 GMT",
+    "source": "Answers（アンサーズ）"
    },
    {
-    "title": "ヤンマーがノルウェーの養殖設備大手を約1,000億円で買収。その技術は日本の水産業をどう変える？ - WIRED.jp",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ3U1QTV5dTluNEhNNkI4bkEtTGNUdjliME1xaDhQR01LN3UzY19MamFMdU5BZFhnbkdXVkV6ZS14c2FIbWlGZl8yWW10Z2x4RVVUOC1YQ3VPa2JyVDVUQnpZQ2ROU0FwZEluRHBKUXJZOFZ5eTFaNXAtNmNTcmE1a2ZPR2Z0VHUta1prRDNn?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:00:00 GMT",
-    "source": "WIRED.jp"
+    "title": "二輪車の張雪、重慶で新工場着工＝28年稼働へ - NNAアジア",
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5qdVNOMGZQdERpdzV6MTlfRFFsN0prczI0dmg4ZW1FMmpaTlNaOThZQmVCWVU4S2NuUjNXejFiSHRtaE5BTkE?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 15:00:00 GMT",
+    "source": "NNAアジア"
    },
    {
-    "title": "三井化学、二軸経営を進化 JSR買収で半導体分野を強化 - 電波新聞デジタル",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fNVJEZTV0eXIyVWhGMk8tbGFnTi1iYk10X0dwTElYOTNiQlEzeV9kdk04U2NKN2FidEFva0lKWVk5czU1Q3lkMU1DUW51U2dXWWc?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:30:00 GMT",
-    "source": "電波新聞デジタル"
+    "title": "Musk Says Optimus Will Have a “Great Hand” No Demo Robot Has. Optimus V3 Is Already 8 Months Late - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM05HQ20yVDY3M2dxUGlGMlFIVHRRb1NKLTlwU0FIaVhtajZuY3BUWDYwdFhncXd5ckVkSTVpRllHS1k5Vi1TamUyOUlkaVQyNTVUdEJxZS1sYVM5T3NXblhTZHRjbGFoblRCQ3lWM1lmMUsxY1N2Q0szb0VESjF1cGNrZWlSRVBtRndCUFp2a3FFWTEtT0ZjcDNsTFBvNTlyNkZHYTNnSG9PMGlBZTlCYWRSVXg3QTJ3UXFacThOSE0?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:19:09 GMT",
+    "source": "TIKR.com"
    },
    {
-    "title": "たった1つの企業買収がバフェットを〈投資の神様〉に導いた…｢割安株に長期投資｣という理想像の裏にあるスキームとは - 東洋経済オンライン",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85aEJRSU03eHlEQTEyNDI0c1R2MExXLW5OQk43N0Rpc2xkalhyeGVrUkdOZDBSc2pQTGdUbkZLWjNlaWQ0MS1YemZESVhFaTB5MFhNbW1UNE91QWc?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:00:00 GMT",
-    "source": "東洋経済オンライン"
+    "title": "AAON、従来の自社株買いプログラム完了を受け、4億ドルの買い戻しを承認 - Securities.io",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZlljaFFEcFBUYWFYZ0hDY3VrdEY3QnNvN2ZDUlRRVjUxQ1NpSUY0M0RVcnRiLU05bmdNeE5uMnJ4SEhNNGNmSUkwelo2bTVpblkxOHpZa2NrUTFyaWxmeGlGSzBBdDUyc2lpSkQwdnBuNGdWUEZ4eElKMUZlUmIxSFpObHJHdWpZYng0VkQtMHFlYXdUX2E1RjlB?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 22:11:17 GMT",
+    "source": "Securities.io"
    },
    {
-    "title": "【11月資本業務提携サマリー】ゆうちょ銀行、松井証券に2割出資｜出光興産はKeePer技研の2位株主に - M&A Online",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBwYzJfU2pTZkNVd0ZpN2kyS0VPRkhkdl9oeHpDTlJnWHRBU210TW9DYS1ZSEE5RFVaX1dNcVAyX3l5Y3RBUVNrbUdEMjFiZDE4UEtURC1pVDBJWjc0RUFrTTRJd0tfbWRvU0ZTMElqQlExblJIcS1IWXNxWEg?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 21:50:00 GMT",
-    "source": "M&A Online"
-   },
-   {
-    "title": "オーセンティック・ブランズ・グループがトゥルー・リリジョン買収に向け、独占交渉を進めていると報じられる - FashionNetwork France",
-    "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxOUzJSdkRyUWhVUktRdm9neFh2NUdPZmpFeTByb3pNQXFkXzNhU3dwWjBXNkFpUHRlN1NlMG11NVBSTllBbU45TmJIazN2dmNrTVNNTmE5NHhETE1VbWdwSzIyQlZtcE8tZllQa0FHeTNVemd4NjlndkN3NEVTaWltTjdfcUtCMTFaVEJ4UnlPaWQzZGR2UldVM1h1aXJlRm5uTWhyR1N4MzFGaUxZUThINW9LWnJ4TFQ4X3ZOVTNIckRzX3B2LTFFd0dheG5HLWhpQktMV093dUNuU1UzdGJJdWxJemt0UDNCVjJ2cmZFbGt5UnRXOExTMVpSbFM0RW51ektFU1hHVzZCblVpSzQtblQ4OXZyT1hrUDRpOVpTRjJhQmhQdHlSaTcyaUJMdVF0ajZhMFQ2eDJ6ZVhqUlBXR0FpanpYbHVqa0hMWnp1WDN1V0ZRaGE4ckhFRWVzTUQzVlZqMUp5cWIwUTM0RzZoWFowbDdFZnJZbjl3aklUaWZoTzZ2dzh0LW5zRXBtSHoweDJUWkVmMnZXb3FkbXBXdlo0a3g1TFcxaDV1UU5PWEZmb2lOanh6LUxhR01pRFU2UmNkZjJORFFuazB4SS1NZWVGMkVodnRQWFFONjN6eVk5Q3o5ZUZyM0FZTHVOMGducl9UTnZMS29pOUNwR3hDdjRQMlBiWDFOcWxaSzdYSnpIbnk0Vnh1dDdqck93RDdubmstMTU0VkpvYXVRdWZ3VmJKMWlfWUpyVS1nUkc2dDRENDgwYWVzeDk0WnctMUNtWExjVHE5Q3pBSVRPLWE2X2hLbnhXeHB2TkVTNTBJbWdBeWhmeVNxX28ycHY5WVdGNnZPeHpoSEsxX19OSVlQZWRqZTJNdw?oc=5",
-    "pubDate": "Mon, 07 Dec 2026 00:14:47 GMT",
-    "source": "FashionNetwork France"
-   },
-   {
-    "title": "新興PEのRedis Partners、韓国の半導体装置メーカーTSTを約24億円で買収 - BigGo ファイナンス",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wYWc5Q3lDSnUzVTlCemQ0ckZybHJ4VF82M1NNN3BweXJsTWZQRWM5bEV1alpHcVVfUHhyOWNsY1VRX3JvV21YbFliNTNkWEwycXhGV0xhWmROQnVjYmZvQWVKVDF1a19ZNnR1d2RDTmNxNTFE?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 22:05:00 GMT",
+    "title": "HEP TECH CO., LTD. 2026-12-07 決算説明会 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52SmdZaVV3dFFCUkdsY2d4T2VpaEJvcnotRzF4N3JXbXJheHFmal91Q0RCZ0Juc3MyU2daNkd0RVpINk9oSVU2UkNsVEVqc2IyZGlzbTBiMHFoM1p1MEs4VDZVYnRxU2pEX0tJdlFUSGhWVl9ublVCaHRQLVdJYzQ?oc=5",
+    "pubDate": "Mon, 07 Dec 2026 23:20:34 GMT",
     "source": "BigGo ファイナンス"
    },
    {
-    "title": "車載大手3社が半導体など共同購買、技術や新事業の連携も拡大 - LIGARE（リガーレ）",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lRnUtUDRoM0JyanlWUFlicjA0NVhMOUNVYmk0cGlHNkNGSms5MFJEZHhhRVRlWkVEUWNGMmktSndMYVE5MzBUYTJxOVlpNWZsd01zRi1zcnFET2Ywb0pfcmFHREgxdmFJcWtGdzZwX29RVGpxd00tMmhwMlZQQQ?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 23:32:47 GMT",
-    "source": "LIGARE（リガーレ）"
+    "title": "焦点：米防衛技術に巨額資金、買収・淘汰で再編加速へ 業界幹部予想 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zQ0NPaHBpV0NSU2hzVHRTS2NqanoxN1F6cmhMN3kzM1p1VnRHQmlmRkpSWDZIc0FnTF8xQ1gtc0RGUFJBRmlaZTJBV2tKb1pPM0FFejNJeEpmZHR2S0RTbFBRcnE4U00tWXlTc2JEc2xJM015VEVvX0FhMTJYdFU?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:48:22 GMT",
+    "source": "Reuters"
    },
    {
-    "title": "丸祐、一大鋳造企業に テクノメタル買収で新規開拓 - 日刊工業新聞",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kVGVJcWhDbi1MZFdPU3Z0QzlSMTE2SHdHdjRHOGhSbGx5ZFVJRUNObTREemxicFV3UUtpYndiVGRRWUpPTFpqcWJMMHNYNnJORlhvVzJoaHM?oc=5",
-    "pubDate": "Sun, 06 Dec 2026 20:00:00 GMT",
-    "source": "日刊工業新聞"
+    "title": "NYTが映画評価サイト企業を530億円で買収へ 経営多角化の柱に - 朝日新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yYk1lNFh0NFFVM2wtS1duZHNOUzRjd3M2TUdPTXdPQUZlTG5mekNVUXlheHZxSjFQUVZScDFQeE53WDFJMEs1UkVqR0M5OHRVT0hGT2JHZkpub0QtM2t5dmZWUzFCblE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:49:14 GMT",
+    "source": "朝日新聞"
+   },
+   {
+    "title": "泉州電業[9824]：「中期経営計画」の策定に関するお知らせ 2026年12月8日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02RjdTLWdITWtEdWJVUUMzV3VLV09ZdWJUd0p4ME5kUU1IalVFZFFhQlpfOTFGS0lfQThabE5jblRVZk9xbnJQVW5vSGN4aWRUZEZmWExYTTNYMk5iVkZwTXBSV21yS0J1Y3c?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:00:00 GMT",
+    "source": "日本経済新聞"
+   },
+   {
+    "title": "就労継続支援A型における新規事業者指定の一時停止 - 札幌市",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FOGlKeTF0Z3FUUGo2N3JwWFNXWi1uazhFTjZ1SlJXaTJLQXBpTXFqSk1EWktoZ3ZyeG5LNkdMNWRsbG53NHZjRXB4NmxsSDVuRzQ1RmxCVQ?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:09:59 GMT",
+    "source": "札幌市"
+   },
+   {
+    "title": "クラフティアとふるさと熱電の資本業務提携について - 西日本新聞me",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zclVCMnJZYlBTVEhZazRYYVhNbXhLbm90NFpWbWlWVnFFem41alByX2NYeWVQcWRQb1NOdG9qU09ZQ0lSd2kxbWR6NmxWY2JwNjlGSkNn?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:32:45 GMT",
+    "source": "西日本新聞me"
+   },
+   {
+    "title": "大ガス、蓄電池で新事業 点検ドローン市場に投入 - 47NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tVjZLSVA2WXVidHFacDZOT0FTVnU1VnVqTkFRdXpfNjJRVnVaYU5kMlF5VDZrakF6blNXSUU3MTFMbVpSOWdpMlpFbw?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:55:00 GMT",
+    "source": "47NEWS"
+   },
+   {
+    "title": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大 - WWDJAPAN",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02a2JaNDdWYlFfUzJORlRUXzlrM3FQZ0M2a2liLVVpOWFqaWJLY0dCQlVtZWxkT1plcWdBVGE2ci13T2tzaTFleGNoQy16b3FWem9z?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:26:18 GMT",
+    "source": "WWDJAPAN"
+   },
+   {
+    "title": "NYタイムズ、映画SNS「Letterboxd」を約530億円で買収へ ファンから期待と不安 - CNET Japan",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jS1plUDBzVGFwWVdtdEhFUDlqeVhWT1dnZGVNS0NDVnpYMGoxLWhJY0JwaDhhYzlwVDNjLU9rYXFhelpZd0E3cmdzenlpUmVxeEE?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 06:12:00 GMT",
+    "source": "CNET Japan"
+   },
+   {
+    "title": "韓国ダオル投資証券の買収、筆頭株主の売値は報道前の株価の約4.1倍…一般株主の売却機会巡り波紋（KOREA WAVE） - Yahoo!ニュース",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yamNOcE02REdrZi0tcTlQVTFfN3R2Q2FXZmttQWNjdFJLV2N3TTk4Z05OTTF5bkh2YlF2RnIzWGpkR3h1UFlMdkFONUlQbHJVcXk2QU1FWkF0ZlU3ZTdQWkZKTHl5ZlozenVQald2eEJTNHgzMm9ELW00OTBpSmc?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 01:42:16 GMT",
+    "source": "Yahoo!ニュース"
+   },
+   {
+    "title": "丸紅、米ヘアケア「キッチュ」を1000億円超で買収 美容事業を日米韓で拡大 - BigGo ファイナンス",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYW5ET1Y1UHhSY1VQTlFCWFdKa1l1bHBGTE9SYmdEQ3NyUkNwWTVOaFRrT3RXVjRhUURNbmZWdFVQRmRadUNNYTZYaTdhQmc2SnF5MmtJTjlWMnBhMVZnZXlkQ1VBX3dRbG9SX05RT0Q4VVpM?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 04:55:00 GMT",
+    "source": "BigGo ファイナンス"
+   },
+   {
+    "title": "TOKYO BASE、VCMを23億円で買収 - リユース経済新聞",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zLVYzX1FtTGVhSTJmNnhEVng3OWsyS1FNSWoyRG1mQ01GZXR3WnpmZWxlNFJDakRsdTU5RXV5N1FzZFZIVjV1aEZNTnJLTk9o?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 00:00:50 GMT",
+    "source": "リユース経済新聞"
+   },
+   {
+    "title": "大ガス、蓄電池で新事業 - 京都新聞デジタル",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBTHFfdUd6Sjc5YUowYktvMDBqTDNoZlJsN0NIbFJCZmdOYWRtZkppem9JeFk0QXFrV1ZpOC1Xc2hyV2JTNml1T1hqZVcyci1aSzlGMVM1Rlc?oc=5",
+    "pubDate": "Tue, 08 Dec 2026 05:11:43 GMT",
+    "source": "京都新聞デジタル"
    }
   ]
  }
